@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Page</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome CDN link for icons -->
+  <link rel="stylesheet" href="Login.css"/>
+  <script src="https://kit.fontawesome.com/6360a4103f.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="title"><span>Login Form</span></div>
+    <form action="index.html" id="LoginForm" method="get">
+      <div class="row">
+        <i class="fas fa-user"></i>
+        <input type="text" placeholder="Email or Phone" required />
+      </div>
+      <div class="row">
+        <i class="fas fa-lock"></i>
+        <input type="password" placeholder="Password" required />
+      </div>
+      <p id="error-msg" class="error-msg"></p>
+      <div class="pass"><a href="#">Forgot password?</a></div>
+      <div class="row button">
+        <input type="submit" value="Login" />
+      </div>
+      <div class="signup-link">Not a member? <a href="Signup.php">Signup now</a></div>
+    </form>
+  </div>
+
+  <script src="Login.js"></script>
+</body>
+</html>
+
+<!--email: admin
+    password:12345-->
